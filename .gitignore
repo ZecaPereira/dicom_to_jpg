@@ -1,0 +1,10 @@
+#ignorando os arquivos da venv
+/.venv/
+.venv/
+
+#ignorando os arquivos de atualizações futuras
+erro.html
+error.css
+
+#Ignorando o cache do python
+__pycache__/

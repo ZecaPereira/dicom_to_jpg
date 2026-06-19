@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor DICOM</title>
+    <link rel="stylesheet" href="/static/index.css">
+</head>
+<body>
+
+    <form action="/converter" method="POST" class="container">
+        <h1>Conversor DICOM</h1>
+
+        <div class="input-group">
+            <label for="origem">Pasta com DICOM</label>
+            <input type="text" id="origem" name="pasta_entrada" placeholder="Ex: C:/imagens/dicom">
+        </div>
+
+        <div class="input-group">
+            <label for="destino">Destino das JPEG</label>
+            <input type="text" id="destino" name="pasta_saida" placeholder="Ex: C:/imagens/jpeg">
+        </div>
+
+        <button type="submit">Converter</button>
+    </form>
+
+</body>
+</html>
